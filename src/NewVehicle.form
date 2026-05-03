@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="NewVehicle">
+  <grid id="27dc6" binding="panel" layout-manager="GridLayoutManager" row-count="9" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="500" height="400"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <component id="bccd7" class="javax.swing.JLabel" binding="makeLabel">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Make:"/>
+        </properties>
+      </component>
+      <component id="14242" class="javax.swing.JLabel" binding="modelLabel">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Model:"/>
+        </properties>
+      </component>
+      <component id="6002c" class="javax.swing.JTextField" binding="modelTF">
+        <constraints>
+          <grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties>
+          <text value=""/>
+        </properties>
+      </component>
+      <component id="c63c" class="javax.swing.JLabel" binding="yearLabel">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Year:"/>
+        </properties>
+      </component>
+      <component id="22289" class="javax.swing.JLabel" binding="colorLabel">
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Color:"/>
+        </properties>
+      </component>
+      <component id="a15ce" class="javax.swing.JLabel" binding="typeLabel">
+        <constraints>
+          <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Type:"/>
+        </properties>
+      </component>
+      <component id="12b9e" class="javax.swing.JLabel" binding="statusLabel">
+        <constraints>
+          <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Availability Status:"/>
+        </properties>
+      </component>
+      <component id="b971a" class="javax.swing.JButton" binding="addNewVehicleButton" default-binding="true">
+        <constraints>
+          <grid row="7" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <horizontalAlignment value="0"/>
+          <text value="Add new vehicle"/>
+        </properties>
+      </component>
+      <component id="e4278" class="javax.swing.JLabel" binding="priceLabel">
+        <constraints>
+          <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Rental Price:"/>
+        </properties>
+      </component>
+      <component id="f4735" class="javax.swing.JTextField" binding="priceTF">
+        <constraints>
+          <grid row="6" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="d5d2e" class="javax.swing.JComboBox" binding="statusCB">
+        <constraints>
+          <grid row="5" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="AVAILABLE"/>
+            <item value="MAINTENANCE"/>
+            <item value="OUT_OF-SERVICE"/>
+            <item value="RENTED"/>
+            <item value="RESERVED"/>
+          </model>
+        </properties>
+      </component>
+      <component id="ed495" class="javax.swing.JComboBox" binding="typeCB">
+        <constraints>
+          <grid row="4" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="Sedan"/>
+            <item value="SUV"/>
+            <item value="Coupe"/>
+            <item value="Sport"/>
+            <item value="Luxury"/>
+            <item value="Electric"/>
+          </model>
+        </properties>
+      </component>
+      <component id="d8823" class="javax.swing.JButton" binding="goBackButton">
+        <constraints>
+          <grid row="8" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Go back"/>
+        </properties>
+      </component>
+      <component id="a8e47" class="javax.swing.JComboBox" binding="makeCB">
+        <constraints>
+          <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="Acura"/>
+            <item value="Audi"/>
+            <item value="BMW"/>
+            <item value="Cadillac"/>
+            <item value="Chevrolet"/>
+            <item value="Ferrari"/>
+            <item value="Ford"/>
+            <item value="Honda"/>
+            <item value="Lamborghini"/>
+            <item value="Lexus"/>
+            <item value="Mercedes-Benz"/>
+            <item value="Nissan"/>
+            <item value="Porsche"/>
+            <item value="Subaru"/>
+            <item value="Tesla"/>
+            <item value="Toyota"/>
+          </model>
+        </properties>
+      </component>
+      <component id="8397" class="javax.swing.JComboBox" binding="yearCB">
+        <constraints>
+          <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="2025"/>
+            <item value="2024"/>
+            <item value="2023"/>
+            <item value="2022"/>
+            <item value="2021"/>
+            <item value="2020"/>
+            <item value="2019"/>
+            <item value="2018"/>
+            <item value="2017"/>
+            <item value="2016"/>
+            <item value="2015"/>
+          </model>
+        </properties>
+      </component>
+      <component id="b4dba" class="javax.swing.JComboBox" binding="comboBox3" default-binding="true">
+        <constraints>
+          <grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="Black"/>
+            <item value="White"/>
+            <item value="Gray"/>
+            <item value="Silver"/>
+            <item value="Blue"/>
+            <item value="Red"/>
+            <item value="Green"/>
+            <item value="Yellow"/>
+            <item value="Orange"/>
+          </model>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>

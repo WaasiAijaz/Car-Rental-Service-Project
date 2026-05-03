@@ -1,0 +1,11 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="final_project_3:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/final_project_3_jar</output-path>
+    <root id="archive" name="final_project_3.jar">
+      <element id="module-output" name="final_project_3" />
+      <element id="extracted-dir" path="$USER_HOME$/OneDrive/Documentos/SQL connector/rs2xml.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/jcalendar-1.4/lib/jcalendar-1.4.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$USER_HOME$/OneDrive/Documentos/SQL connector/mysql-connector-java-8.0.19.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
